@@ -15,7 +15,8 @@ This is a Spring Boot demo application that demonstrates integration with AI fun
 - **Spring WebFlux** for reactive web programming
 - **Spring AI 1.0.1** with MCP server support
 - **Gradle 8.14.3** for build management
-- **JUnit 5** for testing
+- **JUnit 5** (Jupiter) for testing - **REQUIRED** (no JUnit 4 compatibility)
+- **Cucumber 7.18.0** for BDD testing with JUnit 5 Platform Engine
 
 ## Essential Commands
 

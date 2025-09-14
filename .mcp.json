@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "peopleQueue": {
+      "type": "sse",
+      "url": "http://localhost:8081/sse"
+    },
     "playwright": {
       "type": "stdio",
       "command": "npx",

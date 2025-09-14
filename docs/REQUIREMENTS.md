@@ -49,10 +49,12 @@ Based on research and practical needs, potential sample services include:
 - **MCP Tools**: `addPerson`, `removePersonFIFO`, `removePersonLIFO`, `peekNext`, `peekLast`, `getQueueSize`, `listQueue`, `clearQueue`, `findPerson`, `getQueueStats`
 
 ### 3. Testing Strategy
-- **BDD Testing**: Integrate Cucumber for behavior-driven development
+- **BDD Testing**: Integrate Cucumber for behavior-driven development with **JUnit 5** (Jupiter)
 - **Gherkin Features**: Write executable specifications for MCP tool behaviors
-- **Spring Boot Test Integration**: Use `@SpringBootTest` with Cucumber context
-- **Gradle Integration**: Configure Cucumber test execution in Gradle build
+- **JUnit 5 Platform**: Use JUnit Platform Engine for Cucumber integration (`cucumber-junit-platform-engine`)
+- **Spring Boot Test Integration**: Use `@SpringBootTest` with Cucumber context and `@CucumberContextConfiguration`
+- **Gradle Integration**: Configure Cucumber test execution in Gradle build with JUnit 5 compatibility
+- **Configuration**: Use `junit-platform.properties` for Cucumber engine configuration
 
 ### 4. Technical Stack (2025)
 - **Java 24** with modern language features
@@ -60,8 +62,8 @@ Based on research and practical needs, potential sample services include:
 - **Spring AI 1.0.1** with MCP server support
 - **Spring WebFlux** for reactive programming
 - **Gradle 8.14.3** for build management
-- **Cucumber 7.x** for BDD testing
-- **JUnit 5** for unit testing
+- **Cucumber 7.18.0** for BDD testing with JUnit 5 Platform Engine
+- **JUnit 5** (Jupiter) for unit testing - **REQUIRED** (no JUnit 4 compatibility)
 
 ### 5. Project Structure
 ```
